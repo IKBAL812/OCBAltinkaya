@@ -17416,6 +17416,17 @@ msgid "You have"
 msgstr "Je hebt"
 
 #. module: account
+#: model_terms:ir.ui.view,arch_db:account.view_move_form
+msgid ""
+"You have <span name=\"invoice_outstanding_credits_label\">outstanding "
+"credits</span> for this customer. You can allocate them to mark this invoice"
+" as paid."
+msgstr ""
+"Je hebt <span name=\"invoice_outstanding_credits_label\">openstaande "
+"creditbedragen</span> voor deze klant. Je kunt deze toewijzen om de factuur "
+"te markeren als betaald."
+
+#. module: account
 #: model_terms:ir.ui.view,arch_db:account.account_invoice_send_wizard_form
 msgid "You have selected the following document types at the same time:"
 msgstr "Je hebt tegelijkertijd de volgende documentsoorten geselecteerd:"
@@ -17641,13 +17652,6 @@ msgid ""
 msgstr ""
 "voor deze klant. Je kunt deze toewijzen om deze creditfactuur als betaald te"
 " markeren."
-
-#. module: account
-#: model_terms:ir.ui.view,arch_db:account.view_move_form
-msgid "for this customer. You can allocate them to mark this invoice as paid."
-msgstr ""
-"voor deze klant. Je kunt deze toewijzen om de factuur te markeren als "
-"betaald."
 
 #. module: account
 #: model_terms:ir.ui.view,arch_db:account.view_move_form
