@@ -11586,6 +11586,17 @@ msgid "You have"
 msgstr "Imate"
 
 #. module: account
+#: model_terms:ir.ui.view,arch_db:account.view_move_form
+msgid ""
+"You have <span name=\"invoice_outstanding_credits_label\">outstanding "
+"credits</span> for this customer. You can allocate them to mark this invoice"
+" as paid."
+msgstr ""
+"Imate <span name=\"invoice_outstanding_credits_label\">outstanding "
+"credits</span> for this customer. You can allocate them to mark this invoice"
+" as paid."
+
+#. module: account
 #: code:addons/account/models/account_payment.py:622
 #, python-format
 msgid "You have to define a sequence for %s in your company."
@@ -11733,11 +11744,6 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:account.view_account_reconcile_model_form
 msgid "e.g. Bank Fees"
 msgstr "npr.: Provizije banke"
-
-#. module: account
-#: model_terms:ir.ui.view,arch_db:account.invoice_form
-msgid "for this customer. You can allocate them to mark this invoice as paid."
-msgstr ""
 
 #. module: account
 #: model_terms:ir.ui.view,arch_db:account.invoice_supplier_form

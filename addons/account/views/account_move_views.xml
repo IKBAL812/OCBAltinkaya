@@ -636,7 +636,7 @@
                     <div groups="account.group_account_invoice,account.group_account_readonly"
                          class="alert alert-info mb-0" role="alert"
                          attrs="{'invisible': ['|', '|', ('move_type', 'not in', ('out_invoice', 'out_receipt')), ('invoice_has_outstanding', '=', False), ('payment_state', 'not in', ('not_paid', 'partial'))]}">
-                        You have <bold><a class="alert-link" href="#outstanding" role="button">outstanding credits</a></bold> for this customer. You can allocate them to mark this invoice as paid.
+                        You have <span name="invoice_outstanding_credits_label">outstanding credits</span> for this customer. You can allocate them to mark this invoice as paid.
                     </div>
                     <div groups="account.group_account_invoice,account.group_account_readonly"
                          class="alert alert-info mb-0" role="alert"
@@ -1241,6 +1241,20 @@
                         <field name="message_ids"/>
                     </div>
                 </form>
+            </field>
+        </record>
+
+        <record id="view_move_form_outstanding_credits_link" model="ir.ui.view">
+            <field name="name">account.move.form.outstanding.credits.link</field>
+            <field name="model">account.move</field>
+            <field name="inherit_id" ref="view_move_form"/>
+            <field name="priority" eval="1"/>
+            <field name="arch" type="xml">
+                <!-- Wrap the label after Odoo translates the complete banner. -->
+                <xpath expr="//span[@name='invoice_outstanding_credits_label']" position="before"> <a name="invoice_outstanding_credits_link" class="alert-link" href="#outstanding" role="button"/></xpath>
+                <xpath expr="//a[@name='invoice_outstanding_credits_link']" position="inside">
+                    <span name="invoice_outstanding_credits_label" position="move"/>
+                </xpath>
             </field>
         </record>
 

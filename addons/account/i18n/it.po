@@ -17430,6 +17430,17 @@ msgid "You have"
 msgstr "Ci sono"
 
 #. module: account
+#: model_terms:ir.ui.view,arch_db:account.view_move_form
+msgid ""
+"You have <span name=\"invoice_outstanding_credits_label\">outstanding "
+"credits</span> for this customer. You can allocate them to mark this invoice"
+" as paid."
+msgstr ""
+"Ci sono <span name=\"invoice_outstanding_credits_label\">crediti in "
+"sospeso</span> per il cliente. Assegnarli per impostare la fattura come "
+"pagata."
+
+#. module: account
 #: model_terms:ir.ui.view,arch_db:account.account_invoice_send_wizard_form
 msgid "You have selected the following document types at the same time:"
 msgstr "Hai selezionato contemporaneamente i seguenti tipi di documento:"
@@ -17656,11 +17667,6 @@ msgid ""
 "for this customer. You can allocate them to mark this credit note as paid."
 msgstr ""
 "per il cliente. Assegnarli per impostare la nota di credito come pagata."
-
-#. module: account
-#: model_terms:ir.ui.view,arch_db:account.view_move_form
-msgid "for this customer. You can allocate them to mark this invoice as paid."
-msgstr "per il cliente. Assegnarli per impostare la fattura come pagata."
 
 #. module: account
 #: model_terms:ir.ui.view,arch_db:account.view_move_form

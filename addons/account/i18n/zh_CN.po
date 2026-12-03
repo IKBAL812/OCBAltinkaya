@@ -16591,6 +16591,16 @@ msgid "You have"
 msgstr "您有"
 
 #. module: account
+#: model_terms:ir.ui.view,arch_db:account.view_move_form
+msgid ""
+"You have <span name=\"invoice_outstanding_credits_label\">outstanding "
+"credits</span> for this customer. You can allocate them to mark this invoice"
+" as paid."
+msgstr ""
+"您有 <span name=\"invoice_outstanding_credits_label\">未完成贷方</span> "
+"对于这个客户，您可以将它们分配为标记此结算单已支付。"
+
+#. module: account
 #: model_terms:ir.ui.view,arch_db:account.account_invoice_send_wizard_form
 msgid "You have selected the following document types at the same time:"
 msgstr "您同时选择了以下文档类型："
@@ -16800,11 +16810,6 @@ msgstr "例如：INV"
 msgid ""
 "for this customer. You can allocate them to mark this credit note as paid."
 msgstr "对于这个客户，您可以将他们标记已支付应收凭单。"
-
-#. module: account
-#: model_terms:ir.ui.view,arch_db:account.view_move_form
-msgid "for this customer. You can allocate them to mark this invoice as paid."
-msgstr "对于这个客户，您可以将它们分配为标记此结算单已支付。"
 
 #. module: account
 #: model_terms:ir.ui.view,arch_db:account.view_move_form

@@ -17278,6 +17278,16 @@ msgid "You have"
 msgstr "Sinulla on"
 
 #. module: account
+#: model_terms:ir.ui.view,arch_db:account.view_move_form
+msgid ""
+"You have <span name=\"invoice_outstanding_credits_label\">outstanding "
+"credits</span> for this customer. You can allocate them to mark this invoice"
+" as paid."
+msgstr ""
+"Sinulla on <span name=\"invoice_outstanding_credits_label\">avoimia "
+"tositteita</span> tälle asiakkaalle. Voit kohdistaa niitä tähän laskuun."
+
+#. module: account
 #: model_terms:ir.ui.view,arch_db:account.account_invoice_send_wizard_form
 msgid "You have selected the following document types at the same time:"
 msgstr "Olet valinnut seuraavat asiakirjatyypit samanaikaisesti:"
@@ -17503,11 +17513,6 @@ msgid ""
 msgstr ""
 "tälle asiakkaalle. Voit kohdentaa ne merkitsemään tämän hyvityslaskun "
 "maksetuksi."
-
-#. module: account
-#: model_terms:ir.ui.view,arch_db:account.view_move_form
-msgid "for this customer. You can allocate them to mark this invoice as paid."
-msgstr "tälle asiakkaalle. Voit kohdistaa niitä tähän laskuun."
 
 #. module: account
 #: model_terms:ir.ui.view,arch_db:account.view_move_form
